@@ -1,0 +1,29 @@
+# General
+node_modules/
+dist/
+build/
+.DS_Store
+.env
+*.log
+
+# Capacitor
+# https://capacitorjs.com/docs/basics/workflow#ignoring-files
+
+# Android
+android/.gradle
+android/app/build
+android/app/src/main/assets/public
+android/capacitor.settings.gradle
+
+# iOS
+ios/App/App/public/
+ios/App/Podfile.lock
+ios/DerivedData/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Local env files
+.env.local
+.env.*.local

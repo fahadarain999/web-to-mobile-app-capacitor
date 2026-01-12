@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "start": "cd www && npm run dev",
+    "build": "cd www && npm run build",
+    "sync": "npx cap sync",
+    "android": "cd www && npm run build && cd .. && npx cap sync && npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  }
+}
